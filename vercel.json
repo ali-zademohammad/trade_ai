@@ -1,10 +1,7 @@
+
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
-    {
-      "source": "/api/crypto-prices",
-      "destination": "https://nof1.ai/api/crypto-prices"
-    },
     {
       "source": "/(.*)",
       "destination": "/index.html"
@@ -21,10 +18,6 @@
         {
           "key": "X-Frame-Options",
           "value": "DENY"
-        },
-        {
-          "key": "X-XSS-Protection",
-          "value": "1; mode=block"
         }
       ]
     }
