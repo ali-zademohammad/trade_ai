@@ -4,7 +4,7 @@
   "rewrites": [
     {
       "source": "/api/crypto-prices",
-      "destination": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,tron,chainlink,litecoin&vs_currencies=usd"
+      "destination": "https://api.coinranking.com/v2/real-time/sse"
     },
     {
       "source": "/(.*)",
